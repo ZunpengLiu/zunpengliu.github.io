@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Publications · Zunpeng Liu Lab</title>
+  <meta name="description" content="Zunpeng Liu Lab at Vanderbilt University studies how gene regulation erodes in brain aging and neurodegeneration, and how it can be restored.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%23c2512a'/><stop offset='1' stop-color='%231d6b73'/></linearGradient></defs><rect width='64' height='64' rx='16' fill='url(%23g)'/><text x='32' y='42' font-family='Georgia' font-size='28' fill='white' text-anchor='middle'>ZL</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-dark="true">
+  <header id="site-header"></header>
+
+  <main>  <section class="page-hero">
+    <div class="container">
+      <div class="kicker">Publications</div>
+      <h1>Publications</h1>
+      <p><b>#</b> equal contribution · <b>*</b> corresponding author. Also on <a href="https://scholar.google.com/citations?user=Yk4VxGQAAAAJ&amp;hl=en" target="_blank" rel="noopener" style="color:#f3a27e">Google Scholar</a>.</p>
+      <div class="hero-actions" style="margin-top:28px"><a class="btn" href="#selected">Selected</a><a class="btn ghost" style="border-color:rgba(255,255,255,.35)" href="#all">All publications</a></div>
+    </div>
+  </section>
+
+  <section class="section tight" id="selected">
+    <div class="container">
+      <h2 class="section-title">Selected publications</h2>
+      <div id="pub-selected"></div>
+    </div>
+  </section>
+
+  <section class="section tight" id="all">
+    <div class="container">
+      <h2 class="section-title">All publications</h2>
+      <div class="pub-toolbar">
+        <div class="seg" id="pub-seg">
+          <button class="on" data-f="all">All</button>
+          <button data-f="first">First / co-first</button>
+          <button data-f="review">Reviews</button>
+          <button data-f="preprint">Preprints</button>
+        </div>
+        <input class="search" id="pub-search" type="search" aria-label="Search publications" placeholder="Search title, author, journal, year…">
+      </div>
+      <div id="pub-list"></div>
+    </div>
+  </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
